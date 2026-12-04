@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicCare | Public Grievance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Civic<span>Care</span></div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#report">Report Issue</a></li>
+                <li><a href="#track">Track Complaint</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#admin">Admin</a></li>
+            </ul>
+
+            <a href="#report" class="nav-btn">Report Now</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">A STEP TOWARDS A CLEANER COMMUNITY</p>
+
+            <h1>Make Your City<br>
+                <span>Better Together.</span>
+            </h1>
+
+            <p>
+                Report public issues, share your concerns and
+                help create cleaner, safer and better public spaces.
+            </p>
+
+            <a href="#report" class="primary-btn">Report an Issue</a>
+            <a href="#about" class="secondary-btn">Learn More</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About CivicCare</h2>
+        <p>
+            CivicCare is a digital platform designed to connect
+            citizens with responsible authorities. It allows people
+            to report civic problems with photographs, descriptions
+            and location details and track complaint progress.
+        </p>
+    </section>
+
+    <section class="features">
+        <h2>What We Offer</h2>
+
+        <div class="feature-container">
+            <div class="feature-card">
+                <h3>Report Issues</h3>
+                <p>Submit complaints about public problems easily.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Upload Photos</h3>
+                <p>Share photographs as evidence of civic issues.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Track Complaints</h3>
+                <p>Check the progress of your submitted complaints.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Better Communities</h3>
+                <p>Support cleanliness and proper public maintenance.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="report" id="report">
+        <h2>Report a Public Issue</h2>
+        <p>Help us identify and resolve problems in your area.</p>
+
+        <form id="complaintForm">
+            <input type="text" id="citizenName"
+                placeholder="Your Name" required>
+
+            <input type="tel" id="phone"
+                placeholder="Phone Number" required>
+
+            <select id="category" required>
+                <option value="">Select Issue Category</option>
+                <option>Garbage and Waste</option>
+                <option>Sanitation</option>
+                <option>Damaged Public Facilities</option>
+                <option>Water Problems</option>
+                <option>Road and Drainage</option>
+                <option>Other</option>
+            </select>
+
+            <input type="text" id="location"
+    placeholder="Enter Issue Location" required>
+
+<button type="button" id="locationButton">
+    Use My Current Location
+</button>
+
+<p id="locationMessage">
+    Click the button to detect your location.
+</p>
+
+<input type="hidden" id="latitude">
+<input type="hidden" id="longitude">
+
+            <textarea id="description"
+                placeholder="Describe the Problem" required></textarea>
+
+            <label for="photo">Upload Issue Photograph</label>
+<input type="file" id="photo" accept="image/*">
+
+<div id="photoPreview"></div>
+
+            <button type="submit">Submit Complaint</button>
+        </form>
+    </section>
+
+    <section class="track" id="track">
+        <h2>Track Your Complaint</h2>
+        <p>Enter your complaint ID to check its status.</p>
+
+        <div class="track-box">
+            <input type="text" id="trackId"
+                placeholder="Enter Complaint ID">
+            <button id="trackButton" type="button">
+                Track Status
+            </button>
+        </div>
+
+        <div id="trackResult"></div>
+    </section>
+
+    <section class="field-visit">
+        <h2>Our Field Visit</h2>
+        <p>
+            Understanding public facilities through our visit
+            to Shivamogga Government Bus Stand.
+        </p>
+        <p> From College: PES Institute of Technology and Management (PESITM), Shivamogga </p>
+        </p>
+        <h3>Visited By – Project Team</h3>
+<ul>
+    <li>Sunaina Khanum</li>
+    <li>Zunera Khanum</li>
+    <li>Misbha Firdous</li>
+    <li>Sinchana P.U.</li>
+</ul>
+
+        <div class="visit-box">
+            <h3>Shivamogga Government Bus Stand</h3>
+            <p>
+                Field study, interaction with cleaning staff
+                and observation of public facilities.
+            </p>
+            <p>Our field visit photographs will be displayed here.</p>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <section id="admin" class="section">
+    <h2>Admin Login</h2>
+    <p>Only authorized administrators can access the dashboard.</p>
+
+    <button type="button" onclick="adminLogin()">
+        Admin Login
+    </button>
+</section>
+        <h2>CivicCare</h2>
+        <p>Working Together for Better Public Spaces.</p>
+        <p>Public Grievance and Civic Issue Reporting System</p>
+        <p>© 2026 CivicCare. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
